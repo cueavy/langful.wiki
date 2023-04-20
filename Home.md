@@ -3,11 +3,11 @@
 <dvi align = "center" >
 
 [
-[en_us](en_us/en_us.md)
+[en_us](en_us)
 ]
  | 
 [
-[zh_cn](zh_cn/zh_cn.md)
+[zh_cn](zh_cn)
 ]
 
 </dvi>
